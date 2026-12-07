@@ -608,7 +608,7 @@ if __name__ == '__main__':
         css=CUSTOM_CSS,
         head=HEAD_HTML,
         share=share_enabled,
-        server_name='127.0.0.1',
+        server_name='0.0.0.0',
         server_port=server_port,
         allowed_paths=[ASSETS_DIR],
     )
