@@ -1,0 +1,19 @@
+question,expected
+What do I type as my email to enter the app?,27
+Where can I find my marks for this semester?,30
+I want to drop a subject,29
+How do I get to the secretariat?,14
+Who is the doctor of DAI313?,1
+Which room is the MAT311 tutorial in?,6
+I forgot where Gate 3 is,11
+Can I change my account password?,28
+When is the final exam timetable?,36
+The SIS website shows an error,22
+Where do I send the fees receipt?,31
+Where is the nearest pharmacy?,fallback
+What is the weather today?,fallback
+Tell me a joke,fallback
+Who won the football match yesterday?,fallback
+Who teaches the course?,clarify
+Where is the hall?,clarify
+What is the course name?,clarify
