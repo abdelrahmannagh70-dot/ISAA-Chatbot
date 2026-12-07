@@ -602,7 +602,7 @@ chat_app = create_demo()
 
 if __name__ == '__main__':
     share_enabled = os.getenv('GRADIO_SHARE', 'false').lower() == 'true'
-    server_port = int(os.getenv('GRADIO_SERVER_PORT', '7860'))
+    server_port = int(os.getenv('GRADIO_SERVER_PORT', '7862'))
     chat_app.launch(
         theme=THEME,
         css=CUSTOM_CSS,
